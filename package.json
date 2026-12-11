@@ -1,0 +1,1 @@
+{"description":"One Image: The Fridge at 3 A.M. — make.fun bounty entry","engines":{"node":">=22"},"license":"MIT","name":"makefun-fridge-3am","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
